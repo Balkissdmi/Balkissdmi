@@ -9,6 +9,7 @@
 # 🚀 Featured Project — PFE 2025
 
 ## 🔷 Talent Bridge — Intelligent Recruitment & Training Platform
+> 🔒 Source code is private (academic + internship project). Available on request.
 
 - Full-stack recruitment & training platform with AI matching and chatbot assistant
 - Modular 3-tier architecture + Agile Scrum delivery
